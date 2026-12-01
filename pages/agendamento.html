@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Clínica - Agendamento</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo">
+        <img src="../assets/logo.fw.png" alt="Minha Clínica">
+      </a>
+      <nav>
+        <ul class="menu">
+          <li><a href="../index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre a clínica</a></li>
+          <li><a href="agendamento.html">Agendamento</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Clínica Odontológica<br>Referência</h1>
+        <p>Odontologia geral, estética e ortodontia</p>
+      </div>
+      <div class="hero-image">
+        <img src="../assets/hero.png" alt="Dentista e paciente sorrindo">
+      </div>
+    </div>
+  </section>
+
+  <main class="conteudo">
+    <div class="container">
+      <div class="agendamento">
+        <h2>AGENDAMENTO</h2>
+
+        <form id="form-agendamento" class="formulario" action="#" method="post">
+          <div class="campo">
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" required>
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div class="campo">
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" required>
+          </div>
+
+          <div class="campo campo-radio">
+            <label>Prefere ser atendido:</label>
+            <div class="opcoes-radio">
+              <label>
+                <input type="radio" name="periodo" value="manha" required>
+                Na parte da manhã
+              </label>
+              <label>
+                <input type="radio" name="periodo" value="tarde">
+                Na parte da tarde
+              </label>
+              <label>
+                <input type="radio" name="periodo" value="tanto-faz">
+                Tanto faz
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="botao-enviar">Solicitar agendamento</button>
+        </form>
+
+        <p id="mensagem-sucesso" class="mensagem-sucesso">
+          Solicitação enviada com sucesso! Em breve entraremos em contato.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Minha Clínica - 2024</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
